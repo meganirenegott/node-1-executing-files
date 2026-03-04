@@ -14,5 +14,9 @@ const inputString = "Javascript Rocks!";
 let reversedString = "";
 
 // Your code here
+// using a for loop to start the end and go backwards
+for (let i = inputString.length - 1; i >= 0; i--) {
+  reversedString += inputString[i];
+}
 
 console.log(reversedString);
